@@ -1,0 +1,17 @@
+# Process Overview
+
+**Authors:** Stone Casey
+
+> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops.
+
+This page summarizes the key workflows a GroceryWatch user moves through. Each process links to the interfaces it uses and the tasks it is made of.
+
+| Process | Description |
+|---|---|
+| [Finding Nearby Stores](Finding-Nearby-Stores) | Locating Kroger stores near the user by device location or ZIP code, viewing them on the map, and reading or writing store reviews. |
+| [Comparing Prices for a Product](Comparing-Prices-for-a-Product) | Choosing a store, searching for a product, and comparing its current and historical prices. |
+| [Managing a Shopping List](Managing-a-Shopping-List) | Creating an account or logging in, then adding and removing products on a saved shopping list. |
+
+## Planned Content
+- Diagram showing how the processes connect (e.g., find a store → search a product → add to list)
+- Which processes require an account and which do not
