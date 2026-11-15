@@ -13,5 +13,21 @@ This page summarizes the key workflows a GroceryWatch user moves through. Each p
 | [Managing a Shopping List](Managing-a-Shopping-List) | Creating an account or logging in, then adding and removing products on a saved shopping list. |
 
 ## Planned Content
-- Diagram showing how the processes connect (e.g., find a store → search a product → add to list)
-- Which processes require an account and which do not
+## Process Connections
+
+A typical session moves through the three processes in this order. Managing a shopping list is the only step that needs an account.
+
+```mermaid
+flowchart LR
+    A["Finding Nearby Stores"] --> B["Comparing Prices for a Product"]
+    B --> C["Managing a Shopping List"]
+    L["Log in or create account"] -.-> C
+```
+
+## Account Requirements
+
+| Process | Account required? | Notes |
+|---|---|---|
+| [Finding Nearby Stores](Finding-Nearby-Stores) | Partly | Locating stores and viewing the map work without an account. Writing a review requires one. |
+| [Comparing Prices for a Product](Comparing-Prices-for-a-Product) | No | Choose a store, search a product, and compare current and historical prices. |
+| [Managing a Shopping List](Managing-a-Shopping-List) | Yes | Saved lists are tied to the user's account. |
