@@ -1,8 +1,8 @@
 # Process Overview
 
-**Authors:** Stone Casey
+**Authors:** Stone Casey, Jordan Dossou
 
-> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops.
+> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops. Page last updated Sunday, November 15, 2026
 
 This page summarizes the key workflows a GroceryWatch user moves through. Each process links to the interfaces it uses and the tasks it is made of.
 
