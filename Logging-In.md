@@ -15,12 +15,12 @@ Logging In allows users to create or sign into a pre-existing GroceryWatch accou
 * An existing account for users attempting log-in
 
 ## Step-by-Step Instructions
-1. **Accessing the Account Screen**
+# 1. Accessing the Account Screen
  1. Open the GroceryWatch application.
  2. If the user is not currently in an active authenticated session, the Login Screen is displayed.
  3. Users with existing accounts can enter their login information to continue.
  4. New users must create an account before accessing the application.
-2. **Creating a new Account**
+# 2. Creating a new Account
  1. Select *Need an Account? Create one** beneath the login form.
  2. Enter a display name containing at least two characters.
  3. Enter a valid email address.
