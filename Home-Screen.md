@@ -2,7 +2,8 @@
 
 **Authors:** Stone Casey
 
-> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops.
+> **Status:** Image added. Awaiting on descriptions.
+<img width="400" height="500" alt="HomeGrocerywatch" src="https://github.com/user-attachments/assets/458f3548-ecb4-4df3-9613-07d81fd17b41" />
 
 ## Purpose
 The landing screen shown when the app opens. Shows deals near the user, the Price Alerts preview (Deluxe tier), and shortcuts to price history and the shopping list. The gear icon opens Settings, which shows system status.
@@ -18,6 +19,5 @@ The landing screen shown when the app opens. Shows deals near the user, the Pric
 - Navigation only; no standalone tasks
 
 ## Planned Content
-- Annotated screenshot of the screen
 - Description of each element and what it does
 - How to reach this screen from other parts of the app
