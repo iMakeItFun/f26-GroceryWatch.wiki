@@ -2,7 +2,9 @@
 
 **Authors:** Stone Casey, Aaron Breslin
 
-> **Status:** Lab 3 placeholder. Screenshots will be added in Lab 4 as the prototype develops.
+> **Status:** Awaiting verification 
+
+<img width="350" height="500" alt="MapGrocerywatch" src="https://github.com/user-attachments/assets/17bf1670-bc3c-4e5e-b9ed-bfbe2731aeb6" />
 
 ## Purpose
 The Map Screen shows nearby Kroger stores on a map and in a list. The list of nearby stores can be used to see the overall rating of the store, and to read and write reviews of the store. This screen can be reached through the navigation buttons at the bottom of the screen.
@@ -36,4 +38,3 @@ The Map Screen shows nearby Kroger stores on a map and in a list. The list of ne
 - [Writing a Store Review](Writing-a-Store-Review)
 
 ## Planned Content
-- Annotated screenshot of the screen
