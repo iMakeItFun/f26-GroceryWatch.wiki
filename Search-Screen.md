@@ -2,7 +2,9 @@
 
 **Authors:** Stone Casey, Aaron Breslin
 
-> **Status:** Lab 3 placeholder. Screenshots will be added in Lab 4 as the prototype develops.
+> **Status:**  Awaiting verification
+
+<img width="350" height="500" alt="SearchGrocerywatch" src="https://github.com/user-attachments/assets/8aa88718-d7e7-4925-92c7-1d006711ee58" />
 
 ## Purpose
 Lets the user search for products, pick a nearby Kroger, see in-store prices, and open a product's price history. This screen can be reached through the navigation buttons at the bottom of the screen.
