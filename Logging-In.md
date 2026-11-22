@@ -2,7 +2,7 @@
 
 **Authors:** Stone Casey, Blaine Langlois
 
-> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops.
+> **Status:** Awaiting verification
 
 <img width="300" height="500" alt="logginginGrocerywatch" src="https://github.com/user-attachments/assets/6e9c2be2-bb27-47a4-a9bd-0f5363ae4440" />
 
