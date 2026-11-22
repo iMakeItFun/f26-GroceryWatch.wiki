@@ -4,6 +4,8 @@
 
 > **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops.
 
+<img width="300" height="500" alt="logginginGrocerywatch" src="https://github.com/user-attachments/assets/6e9c2be2-bb27-47a4-a9bd-0f5363ae4440" />
+
 ## Purpose
 Logging In allows users to create or sign into a pre-existing GroceryWatch account, allowing access to account-exclusive features. Authentication is required to manage a personal shopping list and associate saved products with an individual user.
 
