@@ -44,6 +44,12 @@ The **Comparing Prices for a Product** workflow allows shoppers to search for sp
   * Promotional price banner if on sale (e.g., `Promo $2.79`)
   * **History** and **Add** action buttons
 
+<p align="center">
+  <img src="images/01_product_search.png" alt="Figure 1: Product Catalog Search with Current Shelf & Promotional Pricing" width="380" />
+  <br>
+  <em>Figure 1: Product Catalog Search with Current Shelf & Promotional Pricing</em>
+</p>
+
 ### 4. Viewing Historical Price Trends & Sale Volatility
 * Tap the **History** button next to any item.
 * An interactive **Price History Modal** slides up over the interface:
@@ -54,6 +60,12 @@ The **Comparing Prices for a Product** workflow allows shoppers to search for sp
   * **Metadata:** Displays tracking start date and most recent price check timestamp.
 * If a store raised an item's base price immediately prior to slapping a "sale" tag on it, the visual step chart exposes the pre-sale baseline, empowering the shopper to detect misleading sales.
 * Tap **Close** in the modal header to return to the product search list.
+
+<p align="center">
+  <img src="images/03_price_history.png" alt="Figure 2: Interactive Historical Price Trend Modal with Timeline Filters" width="380" />
+  <br>
+  <em>Figure 2: Interactive Historical Price Trend Modal with Timeline Filters</em>
+</p>
 
 ---
 

@@ -43,6 +43,12 @@ The **Finding Nearby Stores** process enables shoppers to locate nearby grocery 
 * The app captures device coordinates via Expo Location and sends `GET /stores?latitude={lat}&longitude={lng}`.
 * Stores are sorted by proximity to your current physical position.
 
+<p align="center">
+  <img src="images/02_store_locator.png" alt="Figure 1: Store Locator Map and Nearby Stores" width="380" />
+  <br>
+  <em>Figure 1: Interactive Store Locator Map and Nearby Stores List</em>
+</p>
+
 ### 4. Reading and Writing Store Reviews
 * On any store card, tap **Write a review**.
 * A review modal opens displaying:

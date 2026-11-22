@@ -45,6 +45,12 @@ The **Managing a Shopping List** process allows users to build, organize, and ma
 * Tap **Remove** (`DELETE /products/:id`) to delete an item once purchased or no longer needed.
 * The header displays the live **Saved-price total** summarizing the entire cart.
 
+<p align="center">
+  <img src="images/05_account_login.png" alt="Figure 1: User Account Dashboard and Saved Shopping List" width="380" />
+  <br>
+  <em>Figure 1: User Account Dashboard and Saved Shopping List</em>
+</p>
+
 ### 4. Running a Multi-Store Cart Comparison
 * To find where the complete cart is cheapest, enter a ZIP code (e.g., `23508`) under **Compare store prices** and tap **Compare**.
 * **System Action:**
@@ -55,6 +61,12 @@ The **Managing a Shopping List** process allows users to build, organize, and ma
   * The cheapest retailer receives a prominent green border and badge: **★ Lowest Total · Saves $X.XX** (e.g., *Kroger - Portsmouth: $22.45* vs. *Harris Teeter - Ghent: $25.76*).
   * Tapping **View items / Hide items** expands an itemized receipt showing the specific shelf price for each item at that retailer.
   * Users can tap **Swap this item** to substitute a product with a lower-cost alternative available at that store.
+
+<p align="center">
+  <img src="images/04_cart_comparison.png" alt="Figure 2: Multi-Store Cart Price Comparison with Lowest Total Savings & Product Swaps" width="380" />
+  <br>
+  <em>Figure 2: Multi-Store Cart Price Comparison with Lowest Total Savings & Product Swaps</em>
+</p>
 
 ---
 
