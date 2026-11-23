@@ -22,12 +22,18 @@ Searching for a Product allows shoppers to search for grocery items and view the
 2. Select the **Search** tab from the navigation bar at the bottom of the screen.
 3. The Search Screen will display a product search field and a store selection area.
 
+<img width="395" height="850" alt="image" src="https://github.com/user-attachments/assets/060f0972-da99-43af-a84c-dccbc71a0538" />
+
+
 ### 2. Select a Store
 
 1. Locate the store selection area.
 2. Search for nearby stores using a ZIP code or the device's location.
 3. Select the desired store from the available results.
 4. The selected store will be highlighted, indicating that its product pricing information will be used.
+
+<img width="395" height="857" alt="image" src="https://github.com/user-attachments/assets/33222b13-4a06-45fd-be2e-a0d6cbb6ce3d" />
+
 
 ### 3. Search for a Product
 
@@ -46,6 +52,9 @@ Searching for a Product allows shoppers to search for grocery items and view the
    * Current price at the selected store
    * Promotional price, if available
 3. Compare the available products and their prices to identify a suitable option.
+
+<img width="404" height="851" alt="image" src="https://github.com/user-attachments/assets/baf48415-c97c-4598-a752-ddef6f4dee13" />
+
 
 ### 5. Access Additional Product Features
 
