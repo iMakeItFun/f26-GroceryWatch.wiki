@@ -2,7 +2,13 @@
 
 **Authors:** Stone Casey, Jordan Dossou
 
-> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops. Last updated Sunday, November 15, 2026.
+> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops. Last updated Sunday, November 22, 2026.
+
+<img width="391" height="698" alt="Pricing History 1" src="https://github.com/user-attachments/assets/6a4c7b3a-3959-47c0-aff5-5b3c4d250c17" />
+<img width="392" height="697" alt="Pricing History 2" src="https://github.com/user-attachments/assets/4daaaf9d-e649-4083-85a9-43d7223bb856" />
+<img width="392" height="696" alt="Pricing History 3" src="https://github.com/user-attachments/assets/ddee8b42-199e-443f-a162-d5e4a95f0e95" />
+<img width="461" height="700" alt="Pricing History 4" src="https://github.com/user-attachments/assets/02c526ee-0e2e-4356-9e9b-9df258f67869" />
+
 
 **Purpose:** View how a product’s price has changed at a selected store, including regular and promotional price observations.
 
