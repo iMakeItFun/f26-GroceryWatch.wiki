@@ -36,5 +36,3 @@ The Map Screen shows nearby Kroger stores on a map and in a list. The list of ne
 ## Tasks Performed Here
 - [Finding Stores](Finding-Stores)
 - [Writing a Store Review](Writing-a-Store-Review)
-
-## Planned Content
