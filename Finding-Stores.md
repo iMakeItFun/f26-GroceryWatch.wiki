@@ -18,11 +18,17 @@ Finding Stores allows shoppers to locate nearby Kroger stores using their device
 
 ### 1. Open the Map Screen
 
+<img width="399" height="848" alt="image" src="https://github.com/user-attachments/assets/00b7da8b-356f-4442-b9c5-10baaf7b7da1" />
+
+
 1. Open GroceryWatch.
 2. Select the **Map** tab from the navigation bar at the bottom of the screen.
 3. The Map Screen will display options to search using a ZIP code or the device's location.
 
 ### 2. Find Stores Using a ZIP Code
+
+<img width="390" height="848" alt="image" src="https://github.com/user-attachments/assets/14535eec-035a-438d-8574-9536c7a12f8a" />
+
 
 1. Locate the ZIP code search field.
 2. Enter a valid five-digit ZIP code (e.g., `23508`).
@@ -42,6 +48,9 @@ Finding Stores allows shoppers to locate nearby Kroger stores using their device
 3. Each store entry displays its name and address.
 4. Match the numbers in the store list with the corresponding markers on the map to identify a store's location.
 5. Expand a store's review section to view its average rating and customer reviews, if desired.
+
+<img width="401" height="858" alt="image" src="https://github.com/user-attachments/assets/5e7679a3-87d0-45d7-b7c3-484824199085" />
+
 
 ## Expected Result
 
