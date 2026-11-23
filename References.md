@@ -16,8 +16,8 @@ This page tracks the sources and resources used in Lab 1 (Product Description) a
 - Yahoo Finance. (2025, February 13). *6 apps to help you save money on groceries in 2025*. https://finance.yahoo.com/news/6-apps-help-save-money-200105378.html
 
 ## Lab 2 – Prototype Specification References
--Cariaga, V. (2026, February 17). Nearly half of Americans say convenience costs too much: 5 things that are worth it and 5 that aren’t. AOL. https://www.aol.com/articles/nearly-half-americans-convenience-costs-160005718.html
--Consumer Reports names the most and least expensive supermarkets in America. (2026, February 18). Food & Wine. https://www.foodandwine.com/consumer-reports-ranks-most-and-least-expensive-supermarkets-11908047
+- Cariaga, V. (2026, February 17). Nearly half of Americans say convenience costs too much: 5 things that are worth it and 5 that aren’t. AOL. https://www.aol.com/articles/nearly-half-americans-convenience-costs-160005718.html
+- Consumer Reports names the most and least expensive supermarkets in America. (2026, February 18). Food & Wine. https://www.foodandwine.com/consumer-reports-ranks-most-and-least-expensive-supermarkets-11908047
 -Grieco, C. (2023, July 25). Datasembly launches GPI 2.0: The most comprehensive, real-time grocery price index in the nation. Business Wire. https://www.businesswire.com/news/home/20230725142433/en/Datasembly-Launches-GPI-2.0-The-Most-Comprehensive-Real-time-Grocery-Price-Index-in-the-Nation
 -IEEE. (1998). IEEE recommended practice for software requirements specifications (IEEE Std 830-1998).
 -Kroger. (n.d.). Kroger developer portal. https://developer.kroger.com/
