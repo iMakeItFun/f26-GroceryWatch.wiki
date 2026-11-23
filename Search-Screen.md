@@ -39,6 +39,3 @@ Lets the user search for products, pick a nearby Kroger, see in-store prices, an
 - [Searching for a Product](Searching-for-a-Product)
 - [Viewing Price History](Viewing-Price-History)
 - [Adding a Product to Your List](Adding-a-Product-to-Your-List)
-
-## Planned Content
-- Annotated screenshot of the screen
