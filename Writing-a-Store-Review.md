@@ -24,7 +24,15 @@ Read a store's reviews and submit your own star rating and comment (requires bei
 6. (Optional) Type a message explaining why you chose that score.
 7. Submit the review.
 
-> Screenshot for each step: to be added in Lab 4.
+<img width="394" height="696" alt="Store Review 1" src="https://github.com/user-attachments/assets/a57f091d-6c7a-49b2-ba68-8cc980913a47" />
+<img width="393" height="694" alt="Store Review 2" src="https://github.com/user-attachments/assets/f4c3f16f-e844-46ca-a4e6-fce048e003d6" />
+<img width="395" height="700" alt="Store Review 3" src="https://github.com/user-attachments/assets/e2db74a0-2076-4a76-b254-cb6ab9da396d" />
+<img width="395" height="701" alt="Store Review 4" src="https://github.com/user-attachments/assets/b55a6357-5280-4c45-95c9-45d92a80e95e" />
+<img width="395" height="699" alt="Store Review 5" src="https://github.com/user-attachments/assets/a6afa7e0-21f7-4a30-94ec-f3cbafd7afa3" />
+<img width="395" height="700" alt="Store Review 6" src="https://github.com/user-attachments/assets/38b474a7-71ad-440f-b2c5-40b50f1b734a" />
+<img width="395" height="696" alt="Store Review 7" src="https://github.com/user-attachments/assets/08af8e1e-8bff-4dbb-8962-764793918534" />
+<img width="391" height="699" alt="Store Review 8" src="https://github.com/user-attachments/assets/02f8b005-61c3-42af-a5bb-4a24c944193c" />
+
 
 ## Expected Result
 
