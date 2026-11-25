@@ -2,7 +2,7 @@
 
 **Authors:** Stone Casey, Jordan Dossou
 
-> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops. Recently updated Sunday, November 23, 2026
+> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops. Recently updated Tuesday, November 24, 2026
 
 **Interface:** [Map Screen](Map-Screen)
 ## Purpose
