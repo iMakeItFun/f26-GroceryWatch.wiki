@@ -2,7 +2,7 @@
 
 **Authors:** Stone Casey, Jordan Dossou
 
-> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops. Recently updated Tuesday, November 24, 2026
+> **Status:** Lab 3 placeholder. Detailed instructions and screenshots will be added in Lab 4 as the prototype develops. Recently updated Monday, December 7, 2026
 
 **Interface:** [Map Screen](Map-Screen)
 ## Purpose
@@ -45,9 +45,4 @@ Your review is saved and appears in that store's list of recent reviews, showing
 | You can't write a review | You are not logged in | Log in, then return to the Map Screen. |
 | The review won't submit | No rating from 1 to 5 was selected | Select a rating, then submit again. |
 | No stores appear in the list | Location permission was denied or the ZIP code returned no results | Allow location access, or search by a different ZIP code. |
-| *(add exact error text from the prototype)* | | |
-
-## Planned Content
-
-- Screenshots for each step
-- Exact on-screen error messages
+|  | | |
